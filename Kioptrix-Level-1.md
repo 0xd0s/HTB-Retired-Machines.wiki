@@ -1,4 +1,7 @@
-# Nmap
+This is my first write up. I am exploiting this machine as part of TheCyberMentor's Practical Ethical Hacking course. I was able to exploit the machine prior to watching the video. There are really only two parts to this machine: enumeration and exploitation. The vulnerability found during enumeration leads straight to root. 
+
+# Enumeration
+### Nmap
 ```
 sudo nmap -sV -sC -O -oN nmapReults 172.16.16.133
 Starting Nmap 7.92 ( https://nmap.org ) at 2022-08-25 18:38 EDT
@@ -95,7 +98,7 @@ by Ben "epi" Risher 🤓                 ver: 2.7.0
 ```
 Moving on to Nikto to scan for potential vulnerabilities and we have some findings. 
 
-# Nikto
+### Nikto
 ```
 $ nikto -host 172.16.16.133
 - Nikto v2.1.6
@@ -144,6 +147,7 @@ $ nikto -host 172.16.16.133
 
 In the Nikto output we can see that Apache/1.3.20 is outdated and so is mod_ssl/2.8.4. If we run a searchsploit for Apache/1.3.20 we can see a Remote Buffer Overflow exploit call OpenFuck.
 
+# Exploitation 
 ```
 $ searchsploit Apache 1.3 | grep mod_ssl
 Apache mod_ssl < 2.8.7 OpenSSL - 'OpenFuck.c' Remote Buffer Overflow              | unix/remote/21671.c
