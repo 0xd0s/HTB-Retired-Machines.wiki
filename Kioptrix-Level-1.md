@@ -145,7 +145,7 @@ $ nikto -host 172.16.16.133
 + 1 host(s) tested
 ```
 
-In the Nikto output we can see that Apache/1.3.20 is outdated and so is mod_ssl/2.8.4. If we run a searchsploit for Apache/1.3.20 we can see a Remote Buffer Overflow exploit call OpenFuck.
+In the Nikto output we can see that Apache/1.3.20 is outdated and so is mod_ssl/2.8.4. If we run a searchsploit for Apache/1.3.20 we can see a Remote Buffer Overflow exploit called OpenFuck.
 
 # Exploitation 
 ```
