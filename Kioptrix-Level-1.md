@@ -162,4 +162,4 @@ As you can see the command result says 'Spawning shell...' but no shell is avail
 
 ![successfulOpenFuck](https://user-images.githubusercontent.com/101422939/187047399-f4270a9a-9046-4465-8325-a0d1e2e1d68f.png)
 
-As you can see we are root!
+And... we are root!
