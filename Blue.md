@@ -56,7 +56,8 @@ OS and Service detection performed. Please report any incorrect results at https
 Nmap done: 1 IP address (1 host up) scanned in 92.03 seconds
 ```
 
-Since the machine is Windows 7 and SMB is running my first thought goes straight to EternalBlue. Let's check to see if the host is vulnerable. 
+Since the machine is Windows 7 and SMB is running my first thought goes straight to EternalBlue. Let's check to see if the host is vulnerable.
+### NMAP SMB Script Enumeration
 ```
 $ sudo nmap -p445 --script smb-vuln-ms17-010 172.16.16.135
 [sudo] password for kali: 
