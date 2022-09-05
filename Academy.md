@@ -1,8 +1,6 @@
-# Academy
+# Enumeration
 
-## Enumeration
-
-### NMAP
+## NMAP
 As always I started with an nmap scan. The results show that FTP, SSH and HTTP are running. 
 ```
 $ sudo nmap -sV -sC -O -oN nmapReults 172.16.16.136
@@ -50,7 +48,7 @@ Nmap done: 1 IP address (1 host up) scanned in 22.20 seconds
 
 There are several items that indicate the host if running Linux but one of the first things I noticed was that FTP may allow for Anonymous logins and there is a note.txt file that I may be able to pull down. 
 
-### FTP
+## FTP
 Just to verify the version number that NMAP reported I wanted to perform a banner grab. As you can see in the screen shot below that version is vsFTPd 3.0.3.
 
 ![ftp_banner](https://user-images.githubusercontent.com/101422939/188514550-2925dd7d-e1c9-46ab-9a3f-07489567b57b.png)
@@ -62,7 +60,7 @@ The note.txt file provides some good information. For starters it provides the s
 
 ![notes](https://user-images.githubusercontent.com/101422939/188514647-8c2b2579-ea5c-405b-8881-b7b7fafd4ada.png)
 
-### HTTP
+## HTTP
 I started my HTTP enumeration by visiting the website just to see what information it may provide. The base URL is a default Apache2 webpage. 
 
 ![default webpage](https://user-images.githubusercontent.com/101422939/188514949-78dc7e4e-887b-473e-92c4-814cc63b4ce6.png)
