@@ -104,7 +104,7 @@ So, these credentials are for a mysql database but from looking into the /etc/pa
 
 ![ssh_w_grimmie](https://user-images.githubusercontent.com/101422939/188515764-44a9c7ce-2444-429b-831e-73cdd798d118.png)
 
-# Privilege Escalation
+## Privilege Escalation
 
 At this point I got stuck and had to rely on TCM for assistance. There is a backup.sh file that lives in /home/grimmie/. I was unable to find out how exactly this file gets executed as it didn't show up in any cronjobs. However, we can modify this file to include a reverse bash shell. On execution the reverse shell gives us root. 
 
